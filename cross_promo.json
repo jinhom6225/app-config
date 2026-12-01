@@ -1083,6 +1083,21 @@
         "ios": "https://apps.apple.com/app/id6762653421"
       },
       "enabled": true
+    },
+    "keepcovered": {
+      "title": {
+        "en": "KeepCovered: Medicaid Alerts",
+        "es": "KeepCovered: Medicaid y ACA"
+      },
+      "description": {
+        "en": "Medicaid renewal & ACA deadline alerts",
+        "es": "Avisos de renovación de Medicaid y ACA"
+      },
+      "icon_url": "https://raw.githubusercontent.com/jinhom6225/app-config/main/icons/keepcovered.png",
+      "stores": {
+        "android": "https://play.google.com/store/apps/details?id=com.insightmyung.keepcovered"
+      },
+      "enabled": true
     }
   },
   "rules": {
@@ -1167,6 +1182,7 @@
     "talk_to_god": ["word_of_life"],
     "word_of_life": ["talk_to_god"],
     "walk_unlock": ["focusleep"],
-    "focusleep": ["walk_unlock"]
+    "focusleep": ["walk_unlock"],
+    "keepcovered": []
   }
 }
