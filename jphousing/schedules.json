@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 1,
-  "updatedAt": "2026-10-24",
+  "version": 2,
+  "updatedAt": "2026-12-01",
   "operators": [
     {
       "id": "tokyo_toei",
@@ -84,11 +84,11 @@
       "sources": [
         {
           "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/index.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/index_teiki.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.to-kousya.or.jp/site_p.html",
@@ -128,7 +128,7 @@
       "sources": [
         {
           "url": "https://www.pref.osaka.lg.jp/o130210/jutaku_kikaku/boshujigyo/index.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.pref.osaka.lg.jp/faq/faq_000121.html",
@@ -184,15 +184,15 @@
       "sources": [
         {
           "url": "https://www.city.osaka.lg.jp/toshiseibi/page/0000370824.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.city.osaka.lg.jp/hodoshiryo/toshiseibi/0000675035.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.city.osaka.lg.jp/toshiseibi/page/0000688906.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         }
       ]
     },
@@ -230,11 +230,11 @@
       "sources": [
         {
           "url": "https://www.pref.kanagawa.jp/docs/h5z/cnt/f6022/",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.pref.kanagawa.jp/docs/h5z/cnt/f6022/p28450.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.pref.kanagawa.jp/master/sitepolicy.html",
@@ -291,11 +291,11 @@
       "sources": [
         {
           "url": "https://www.city.nagoya.jp/kurashi/juutaku/1014583/1014585/1014586/1014587/index.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.city.nagoya.jp/kurashi/juutaku/1014583/1014585/1014586/1014587/1014589/1034006.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         }
       ]
     }
@@ -332,7 +332,7 @@
         },
         {
           "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/index_maituki.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         }
       ]
     },
@@ -350,23 +350,25 @@
       "dates": {
         "applyStart": "2026-11-02",
         "applyEnd": "2026-11-16",
-        "deadlineType": "counter"
+        "deadlineType": "online_2359",
+        "lottery": "2026-12-16"
       },
-      "status": "expected",
+      "status": "confirmed",
       "applyMethods": [
         "counter",
-        "mail"
+        "mail",
+        "online"
       ],
-      "url": "https://www.city.nagoya.jp/kurashi/juutaku/1014583/1014585/1014586/1014587/1014595/1034007.html",
-      "note": "抽せん制（抽せんは12月）。対象はひとり親世帯・高齢者世帯・障害者世帯。申込先は区役所・支所で、公社や住まいの窓口では受け付けません。一部の世帯は郵送可。締切の扱い（窓口・郵送）は募集案内で確認が必要なため見込みとして表示。",
+      "url": "https://www.city.nagoya.jp/kurashi/juutaku/1014583/1014585/1014586/1014587/1014595/1052003.html",
+      "note": "抽せん制（公開抽せんは12月16日）。対象はひとり親世帯・高齢者世帯・障害者世帯。申込先は区役所・支所の窓口で、公社や住まいの窓口では受け付けません。障害者世帯・高齢者世帯と、手当を受給中の市内のひとり親世帯は郵送・電子申請も可。電子申請は11月16日23時59分まで。",
       "sources": [
         {
-          "url": "https://www.city.nagoya.jp/kurashi/juutaku/1014583/1014585/1014586/1014587/1014595/1034007.html",
-          "checkedAt": "2026-10-24"
+          "url": "https://www.city.nagoya.jp/kurashi/juutaku/1014583/1014585/1014586/1014587/1014595/1052003.html",
+          "checkedAt": "2026-12-01"
         },
         {
-          "url": "https://www.city.nagoya.jp/kurashi/juutaku/1014583/1014585/1014586/1014587/1014595/1046653.html",
-          "checkedAt": "2026-10-24"
+          "url": "https://www.city.nagoya.jp/kurashi/juutaku/1014583/1014585/1014586/1014587/1014595/1034007.html",
+          "checkedAt": "2026-12-01"
         }
       ]
     },
@@ -396,19 +398,19 @@
         "online"
       ],
       "url": "https://www.city.osaka.lg.jp/toshiseibi/page/0000688906.html",
-      "note": "抽選制（公開抽選）。電子申請は最終日の23時59分まで、郵送は最終日の消印まで有効で、窓口受付はありません。区分は親子近居（親子セット・子世帯・親世帯）、若者夫婦・子育て世帯、単身者、一般世帯。親子セットはネット申込みの対象外。10月23日時点でネット受付システムが点検のため停止中なので、再開状況を公式ページで確認してください。",
+      "note": "抽選制（公開抽選は12月16日）。電子申請は最終日の23時59分まで、郵送は最終日の消印まで有効で、窓口受付はありません。区分は親子近居（親子セット・子世帯・親世帯）、若者夫婦・子育て世帯、単身者、一般世帯。親子セットはネット申込みの対象外。",
       "sources": [
         {
           "url": "https://www.city.osaka.lg.jp/toshiseibi/page/0000688906.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.city.osaka.lg.jp/hodoshiryo/toshiseibi/0000675035.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.city.osaka.lg.jp/toshiseibi/page/0000370824.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         }
       ]
     },
@@ -445,11 +447,11 @@
         },
         {
           "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/teiki_2026_11.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/index_teiki.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         }
       ]
     },
@@ -466,30 +468,32 @@
         "senior",
         "other"
       ],
-      "units": null,
+      "units": 800,
       "dates": {
         "applyStart": "2026-11-13",
         "applyEnd": "2026-12-01",
-        "deadlineType": "postmark"
+        "deadlineType": "postmark",
+        "lottery": "2027-01-13"
       },
-      "status": "expected",
+      "status": "confirmed",
       "applyMethods": [
-        "mail"
+        "mail",
+        "online"
       ],
       "url": "https://www.pref.kanagawa.jp/docs/h5z/cnt/f6022/p28450.html",
-      "note": "未発表（2026年10月24日時点）。県の案内冊子では、配布期間などは「県のたより」11月号で知らせる予定とされています。受付開始日と締切日は前年同時期の募集の例からの見込み。申込みは郵送のみ。抽せん日は未定。",
+      "note": "抽せん制。受付は郵送が12月1日の消印まで有効、インターネットは12月1日17時まで（令和8年11月から電子申請を開始）。持参は不可。募集は新築87戸・あき家713戸の計800戸。抽せん会は令和9年1月13日で、結果は同日15時から県のページでも公開予定。当選後の入居は令和9年4月以降（住宅により異なる）。",
       "sources": [
         {
           "url": "https://www.pref.kanagawa.jp/docs/h5z/cnt/f6022/",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.pref.kanagawa.jp/docs/h5z/cnt/f6022/p28450.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
-          "url": "https://www.pref.kanagawa.jp/documents/24850/34_46_siori0810.pdf",
-          "checkedAt": "2026-10-24"
+          "url": "https://www.pref.kanagawa.jp/documents/24838/0811siori_p0_p09.pdf",
+          "checkedAt": "2026-12-01"
         }
       ]
     },
@@ -502,27 +506,28 @@
       "targets": [
         "marriage"
       ],
-      "units": null,
+      "units": 25,
       "dates": {
         "applyStart": "2026-11-16",
         "applyEnd": "2026-11-30",
-        "deadlineType": "online_2359"
+        "deadlineType": "online_2359",
+        "lottery": "2026-12-24"
       },
-      "status": "expected",
+      "status": "confirmed",
       "applyMethods": [
         "online",
         "mail"
       ],
-      "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/index_maituki.html",
-      "note": "未発表。受付開始日と締切日は、毎月募集が各月中旬〜下旬に行われる例（前年11月は13日〜28日）からの見込み。単身者向は1・4・7・10月のみのため、この月は結婚予定者向だけの見込み。抽せん日は未定。",
+      "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/maituki_r8_11.html",
+      "note": "結婚予定者向（定期使用住宅）の抽せん方式で、募集は25戸。受付はオンラインが11月30日23時59分まで、郵送は同日必着（申込書のダウンロードは11月24日18時まで）。結婚後半年以内の人も申込み可。抽せんは12月24日で、結果は同日18時以降に公開。落せん・補欠になった人向けに先着順の二次募集が行われることがあります。",
       "sources": [
         {
-          "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/index_maituki.html",
-          "checkedAt": "2026-10-24"
+          "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/maituki_r8_11.html",
+          "checkedAt": "2026-12-01"
         },
         {
-          "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/maituki_r7_11.html",
-          "checkedAt": "2026-10-24"
+          "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/index_maituki.html",
+          "checkedAt": "2026-12-01"
         }
       ]
     },
@@ -551,15 +556,15 @@
         "online"
       ],
       "url": "https://www.city.nagoya.jp/kurashi/juutaku/1014583/1014585/1014586/1014587/1014589/1034006.html",
-      "note": "抽せん制。募集案内付きの申込書で郵送するか電子申請で、窓口受付はありません。郵送は期間内の消印があり翌月5日までに届いたものが有効（第2回の例）。案内の配布開始は受付初日の直前の開庁日。区分は一般世帯、子育て・若年世帯、多家族・多子世帯、単身者世帯。入居可能日は令和9年3月上旬。",
+      "note": "抽せん制（抽せんは12月18日、YouTubeでライブ配信）。募集案内付きの申込書で郵送するか電子申請で、窓口受付はありません。郵送は期間内の消印があり翌月5日までに届いたものが有効。区分は一般世帯、子育て・若年世帯、多家族・多子世帯、単身者世帯。入居可能日は令和9年3月上旬。",
       "sources": [
         {
           "url": "https://www.city.nagoya.jp/kurashi/juutaku/1014583/1014585/1014586/1014587/1014589/1034006.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.city.nagoya.jp/kurashi/juutaku/1014583/1014585/1014586/1014587/1014589/1014591.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         }
       ]
     },
@@ -580,7 +585,8 @@
       "dates": {
         "applyStart": "2026-12-01",
         "applyEnd": "2026-12-15",
-        "deadlineType": "postmark"
+        "deadlineType": "postmark",
+        "lottery": "2027-01-12"
       },
       "status": "confirmed",
       "applyMethods": [
@@ -588,15 +594,15 @@
         "online"
       ],
       "url": "https://www.pref.osaka.lg.jp/o130210/jutaku_kikaku/boshujigyo/index.html",
-      "note": "抽選制。申込書の配布と受付は同じ期間で、郵送は期間内の消印が有効。ネット申込みは住宅のある地区の指定管理者サイトから。応募区分は一般世帯・福祉世帯（高齢・ひとり親・障がい・単身など）・新婚子育て・親子近居・シルバーハウジング・車いす常用者。抽選日と募集戸数はまだ発表されていません。",
+      "note": "抽選制。申込書の配布と受付は同じ期間で、郵送は12月15日の消印まで有効。ネット申込みは住宅のある地区の指定管理者サイトから。応募区分は一般世帯・福祉世帯（高齢・ひとり親・障がい・単身など）・新婚子育て・親子近居・シルバーハウジング・車いす常用者。抽選は令和9年1月12日に地区ごとの管理センターが公開で行います。応募割れ住戸の受付（抽選）は1月中旬〜下旬で、日程は管理センターごとに異なります。",
       "sources": [
         {
           "url": "https://www.pref.osaka.lg.jp/o130210/jutaku_kikaku/boshujigyo/index.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
-          "url": "https://www.osakafueijutaku.jp/for-searchers/general-recruitment-index.html",
-          "checkedAt": "2026-10-24"
+          "url": "https://www.osakafueijutaku.jp/for-searchers/general-recruitment-index.php",
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.pref.osaka.lg.jp/o130210/jutaku_kikaku/boshujigyo/fukushi.html",
@@ -614,27 +620,28 @@
         "family",
         "single"
       ],
-      "units": null,
+      "units": 333,
       "dates": {
         "announce": "2026-11-25",
         "applyStart": "2026-12-02",
         "applyEnd": "2026-12-02",
-        "deadlineType": "counter"
+        "deadlineType": "counter",
+        "lottery": "2026-12-07"
       },
       "status": "confirmed",
       "applyMethods": [
         "counter"
       ],
       "url": "https://www.city.osaka.lg.jp/toshiseibi/page/0000445609.html",
-      "note": "11月25日に募集住宅一覧を公開し、12月2日の1日だけ会場窓口で追加住戸の申込みを受け付ける予定。当日の受付順ではなく、後日の抽選で住戸を選ぶ順番が決まります（8月の例）。追加住戸はネット受付の対象外。",
+      "note": "11月25日に募集住宅一覧を公開し、12月2日の1日だけ（10時〜16時、正午〜13時を除く）会場窓口で追加住戸の申込みを受け付けます。当日の受付順ではなく、12月7日の抽選会で住戸を選ぶ順番が決まります。希望住戸が決まらなかった人向けの住戸選定会は12月17日・18日、その後に残った住戸は12月21日から先着順で受付。追加住戸の当日受付はネット対象外。",
       "sources": [
         {
           "url": "https://www.city.osaka.lg.jp/toshiseibi/page/0000445609.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.city.osaka.lg.jp/hodoshiryo/toshiseibi/0000675035.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         }
       ]
     },
@@ -663,7 +670,7 @@
       "sources": [
         {
           "url": "https://www.city.nagoya.jp/kurashi/juutaku/1014583/1014585/1014586/1014587/1014593.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         }
       ]
     },
@@ -692,7 +699,7 @@
       "sources": [
         {
           "url": "https://www.city.nagoya.jp/kenkofukushi/koureisha/1016444/1016446.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/014/587/r8_sogo.pdf",
@@ -725,7 +732,7 @@
       "sources": [
         {
           "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/index_maituki.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/maituki_r7_12.html",
@@ -759,7 +766,7 @@
       "sources": [
         {
           "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/index_maituki.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/maituki_r8_1.html",
@@ -796,11 +803,11 @@
       "sources": [
         {
           "url": "https://www.pref.osaka.lg.jp/o130210/jutaku_kikaku/boshujigyo/index.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
-          "url": "https://www.osakafueijutaku.jp/for-searchers/general-recruitment-index.html",
-          "checkedAt": "2026-10-24"
+          "url": "https://www.osakafueijutaku.jp/for-searchers/general-recruitment-index.php",
+          "checkedAt": "2026-12-01"
         }
       ]
     },
@@ -833,11 +840,11 @@
       "sources": [
         {
           "url": "https://www.city.osaka.lg.jp/hodoshiryo/toshiseibi/0000675035.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.city.osaka.lg.jp/toshiseibi/page/0000370824.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         }
       ]
     },
@@ -868,7 +875,7 @@
       "sources": [
         {
           "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/index_teiki.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/teiki_2026_2.html",
@@ -907,7 +914,7 @@
       "sources": [
         {
           "url": "https://www.city.nagoya.jp/kurashi/juutaku/1014583/1014585/1014586/1014587/1014593.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.city.nagoya.jp/houdou/pressr7/3002888/3003667.html",
@@ -941,7 +948,7 @@
       "sources": [
         {
           "url": "https://www.city.osaka.lg.jp/hodoshiryo/toshiseibi/0000675035.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         }
       ]
     },
@@ -970,7 +977,7 @@
       "sources": [
         {
           "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/index_maituki.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/maituki_r8_2.html",
@@ -1003,15 +1010,15 @@
         "online"
       ],
       "url": "https://www.city.nagoya.jp/kurashi/juutaku/1014583/1014585/1014586/1014587/1014589/1034006.html",
-      "note": "抽せん制。郵送または電子申請で、郵送は期間内の消印があり翌月5日までに届いたものが有効（第2回の例）。案内の配布開始は受付初日の直前の開庁日。入居可能日は令和9年6月上旬。",
+      "note": "抽せん制。郵送または電子申請で、郵送は期間内の消印があり翌月5日までに届いたものが有効（第3回の例）。案内の配布開始は受付初日の直前の開庁日。入居可能日は令和9年6月上旬。",
       "sources": [
         {
           "url": "https://www.city.nagoya.jp/kurashi/juutaku/1014583/1014585/1014586/1014587/1014589/1034006.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.city.nagoya.jp/kurashi/juutaku/1014583/1014585/1014586/1014587/1014589/1014591.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         }
       ]
     },
@@ -1040,7 +1047,7 @@
       "sources": [
         {
           "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/index_maituki.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/maituki_r8_3.html",
@@ -1077,7 +1084,7 @@
       "sources": [
         {
           "url": "https://www.pref.osaka.lg.jp/o130210/jutaku_kikaku/boshujigyo/index.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.pref.osaka.lg.jp/faq/faq_000121.html",
@@ -1111,7 +1118,7 @@
       "sources": [
         {
           "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/index_maituki.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/maituki_r8_4.html",
@@ -1146,7 +1153,7 @@
       "sources": [
         {
           "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/index_teiki.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/teiki_2026_5.html",
@@ -1186,7 +1193,7 @@
       "sources": [
         {
           "url": "https://www.pref.kanagawa.jp/docs/h5z/cnt/f6022/p28450.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.pref.kanagawa.jp/docs/h5z/cnt/f6022/p28446.html",
@@ -1227,7 +1234,7 @@
       "sources": [
         {
           "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/index_maituki.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         },
         {
           "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/maituki_r8_5.html",
@@ -1263,7 +1270,7 @@
       "sources": [
         {
           "url": "https://www.city.nagoya.jp/kurashi/juutaku/1014583/1014585/1014586/1014587/1014589/1034006.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-01"
         }
       ]
     }
