@@ -1113,6 +1113,21 @@
         "android": "https://play.google.com/store/apps/details?id=com.mjhlabs.baduk"
       },
       "enabled": true
+    },
+    "volume_booster": {
+      "title": {
+        "ko": "볼륨업",
+        "en": "Volume Booster"
+      },
+      "description": {
+        "ko": "최대 볼륨보다 더 크게, 다이얼 하나로",
+        "en": "Louder than max volume with one dial"
+      },
+      "icon_url": "https://raw.githubusercontent.com/jinhom6225/app-config/main/icons/volume_booster.png",
+      "stores": {
+        "android": "https://play.google.com/store/apps/details?id=com.joe.volumebooster"
+      },
+      "enabled": true
     }
   },
   "rules": {
@@ -1198,6 +1213,7 @@
     "word_of_life": ["talk_to_god"],
     "walk_unlock": ["focusleep"],
     "focusleep": ["walk_unlock"],
-    "keepcovered": []
+    "keepcovered": [],
+    "volume_booster": []
   }
 }
