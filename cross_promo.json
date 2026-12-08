@@ -1176,7 +1176,7 @@
     "chess_puzzle": ["janggi_puzzle", "dots_and_boxes"],
     "dots_and_boxes": ["chess_puzzle", "janggi_puzzle"],
     "janggi_puzzle": ["omok", "dots_and_boxes"],
-
+    "baduk": ["janggi_puzzle", "rush_hour"],
     "jphousingalert": [],
     "classactionalert": [],
     "certexamalert": [],
@@ -1189,8 +1189,8 @@
     "wholesalepricealert": [],
     "airqualityalert": [],
     "peakstamp": [],
-    "trailwalkguide": [],
-    "mountainstampbook": [],
+    "trailwalkguide": ["mountainstampbook"],
+    "mountainstampbook": ["trailwalkguide"],
     "cardbonusalert": [],
     "seafishingtide": [],
     "benefitcalendar": [],
@@ -1198,7 +1198,6 @@
     "word_of_life": ["talk_to_god"],
     "walk_unlock": ["focusleep"],
     "focusleep": ["walk_unlock"],
-    "keepcovered": [],
-    "baduk": []
+    "keepcovered": []
   }
 }
