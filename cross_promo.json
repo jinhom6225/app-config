@@ -1128,6 +1128,21 @@
         "android": "https://play.google.com/store/apps/details?id=com.joe.volumebooster"
       },
       "enabled": true
+    },
+    "strayanimalalert": {
+      "title": {
+        "ko": "입양알림",
+        "en": "Adoption Alert"
+      },
+      "description": {
+        "ko": "우리 지역 보호소 새 강아지·고양이 알림",
+        "en": "New rescue dogs & cats in local shelters"
+      },
+      "icon_url": "https://raw.githubusercontent.com/jinhom6225/app-config/main/icons/strayanimalalert.png",
+      "stores": {
+        "android": "https://play.google.com/store/apps/details?id=com.joe.strayanimalalert"
+      },
+      "enabled": true
     }
   },
   "rules": {
@@ -1214,6 +1229,7 @@
     "walk_unlock": ["focusleep"],
     "focusleep": ["walk_unlock"],
     "keepcovered": [],
-    "volume_booster": []
+    "volume_booster": [],
+    "strayanimalalert": []
   }
 }
