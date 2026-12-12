@@ -1143,6 +1143,23 @@
         "android": "https://play.google.com/store/apps/details?id=com.joe.strayanimalalert"
       },
       "enabled": true
+    },
+    "reversi": {
+      "title": {
+        "ko": "리버시 묘수풀이",
+        "en": "Reversi Puzzles",
+        "ja": "リバーシ詰め"
+      },
+      "description": {
+        "ko": "리버시 레슨·묘수풀이 1,800문제·AI 대국",
+        "en": "Learn Reversi: lessons, puzzles, AI games",
+        "ja": "リバーシのレッスン・詰め1,800問・AI対局"
+      },
+      "icon_url": "https://raw.githubusercontent.com/jinhom6225/app-config/main/icons/reversi.png",
+      "stores": {
+        "android": "https://play.google.com/store/apps/details?id=com.mjhlabs.reversi"
+      },
+      "enabled": true
     }
   },
   "rules": {
@@ -1230,6 +1247,7 @@
     "focusleep": ["walk_unlock"],
     "keepcovered": [],
     "volume_booster": [],
-    "strayanimalalert": []
+    "strayanimalalert": [],
+    "reversi": []
   }
 }
