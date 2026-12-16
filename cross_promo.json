@@ -1160,6 +1160,19 @@
         "android": "https://play.google.com/store/apps/details?id=com.mjhlabs.reversi"
       },
       "enabled": true
+    },
+    "lotto_picker": {
+      "title": {
+        "ko": "토요일 로또"
+      },
+      "description": {
+        "ko": "번호 뽑기·저장·토요일 당첨 알림·QR 확인"
+      },
+      "icon_url": "https://raw.githubusercontent.com/jinhom6225/app-config/main/icons/lotto_picker.png",
+      "stores": {
+        "android": "https://play.google.com/store/apps/details?id=com.joe.lottopicker"
+      },
+      "enabled": true
     }
   },
   "rules": {
@@ -1248,6 +1261,7 @@
     "keepcovered": [],
     "volume_booster": [],
     "strayanimalalert": [],
-    "reversi": []
+    "reversi": [],
+    "lotto_picker": []
   }
 }
