@@ -1173,6 +1173,19 @@
         "android": "https://play.google.com/store/apps/details?id=com.joe.lottopicker"
       },
       "enabled": true
+    },
+    "magnifier_cam": {
+      "title": {
+        "ko": "초점 돋보기"
+      },
+      "description": {
+        "ko": "작은 글씨 크게 보기·멈추면 가장 또렷한 장면"
+      },
+      "icon_url": "https://raw.githubusercontent.com/jinhom6225/app-config/main/icons/magnifier_cam.png",
+      "stores": {
+        "android": "https://play.google.com/store/apps/details?id=com.joe.magnifiercam"
+      },
+      "enabled": true
     }
   },
   "rules": {
@@ -1262,6 +1275,7 @@
     "volume_booster": [],
     "strayanimalalert": [],
     "reversi": [],
-    "lotto_picker": []
+    "lotto_picker": [],
+    "magnifier_cam": []
   }
 }
