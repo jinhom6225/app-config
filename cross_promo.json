@@ -1231,7 +1231,7 @@
     "financial_radar": ["fire_calculator", "kr_briefing"],
     "envelope_screener": ["financial_radar", "salary_ticker"],
     "fire_calculator": ["financial_radar", "salary_ticker"],
-    "salary_ticker": ["kr_briefing", "financial_radar"],
+    "salary_ticker": ["unclaimedrefund", "kr_briefing", "financial_radar"],
 
     "remtime": ["focusleep"],
 
