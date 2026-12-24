@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "version": 3,
-  "updatedAt": "2026-11-18",
+  "version": 4,
+  "updatedAt": "2026-12-24",
   "states": [
     {
       "code": "NY",
@@ -1396,21 +1396,21 @@
             "groups": [
               "all"
             ],
-            "start": "2026-12-01",
-            "end": null,
-            "status": "expected",
+            "start": "2026-12-03",
+            "end": "2027-04-30",
+            "status": "confirmed",
             "note": {
-              "en": "State program for homes heated with #2 heating oil and income above the HEAP limit but below 100% of state median income. One-time help up to $680. Opens in December 2026; exact date not announced.",
-              "es": "Programa estatal para hogares con calefacción de aceite #2 e ingresos por encima del límite de HEAP pero por debajo del 100% del ingreso medio del estado. Ayuda única de hasta $680. Abre en diciembre de 2026; la fecha exacta no se ha anunciado."
+              "en": "State program for homes heated with #2 heating oil and income above the HEAP limit but below 100% of state median income. One-time help up to $680. Open through April 30, 2027, or until funds run out.",
+              "es": "Programa estatal para hogares con calefacción de aceite #2 e ingresos por encima del límite de HEAP pero por debajo del 100% del ingreso medio del estado. Ayuda única de hasta $680. Abierto hasta el 30 de abril de 2027 o hasta que se acaben los fondos."
             },
             "sources": [
               {
                 "url": "https://www.mass.gov/info-details/middle-income-heating-oil-relief",
-                "checkedAt": "2026-10-21"
+                "checkedAt": "2026-12-22"
               },
               {
-                "url": "https://www.mass.gov/orgs/home-energy-assistance-programs",
-                "checkedAt": "2026-10-21"
+                "url": "https://www.mass.gov/news/governor-healey-announces-applications-now-open-for-new-middle-income-heating-oil-relief",
+                "checkedAt": "2026-12-22"
               }
             ]
           },
@@ -1570,23 +1570,23 @@
             ],
             "start": "2026-12-01",
             "end": "2026-12-31",
-            "status": "expected",
+            "status": "confirmed",
             "note": {
-              "en": "December is only for homes with someone 60 or older, or someone with a disability who gets services through the NC Division of Aging and Adult Services. Apply on ePASS or at your county DSS. Last year this opened late.",
-              "es": "Diciembre es solo para hogares con alguien de 60 años o más, o con alguien con discapacidad que recibe servicios de la División de Envejecimiento y Servicios para Adultos de NC. Solicite en ePASS o en el DSS de su condado. El año pasado abrió tarde."
+              "en": "December is only for homes with someone 60 or older, or someone with a disability who gets services through the NC Division of Aging and Adult Services. Apply on ePASS or at your county DSS.",
+              "es": "Diciembre es solo para hogares con alguien de 60 años o más, o con alguien con discapacidad que recibe servicios de la División de Envejecimiento y Servicios para Adultos de NC. Solicite en ePASS o en el DSS de su condado."
             },
             "sources": [
               {
                 "url": "https://www.ncdhhs.gov/divisions/social-services/energy-assistance/low-income-energy-assistance",
-                "checkedAt": "2026-11-18"
+                "checkedAt": "2026-12-22"
               },
               {
                 "url": "https://www.ncdhhs.gov/draft-detailed-model-plan-liheap10-01-2026/download?attachment=",
                 "checkedAt": "2026-11-18"
               },
               {
-                "url": "https://www.ncdhhs.gov/news/press-releases/2025/12/08/ncdhhs-receives-low-income-home-and-energy-assistance-program-funds-new-eligible-north-carolinians",
-                "checkedAt": "2026-11-18"
+                "url": "https://www.ncdhhs.gov/news/press-releases/2026/11/30/low-income-energy-assistance-program-accept-applications-starting-dec-1",
+                "checkedAt": "2026-12-22"
               }
             ]
           },
@@ -1598,7 +1598,7 @@
             ],
             "start": "2027-01-04",
             "end": "2027-03-31",
-            "status": "expected",
+            "status": "confirmed",
             "note": {
               "en": "All other households. Starts the first working day of January (Jan 1 is a holiday). Open until March 31 or until funds run out.",
               "es": "Todos los demás hogares. Empieza el primer día hábil de enero (el 1 de enero es feriado). Abierto hasta el 31 de marzo o hasta que se acaben los fondos."
@@ -1606,11 +1606,11 @@
             "sources": [
               {
                 "url": "https://www.ncdhhs.gov/divisions/social-services/energy-assistance/low-income-energy-assistance",
-                "checkedAt": "2026-11-18"
+                "checkedAt": "2026-12-22"
               },
               {
-                "url": "https://www.ncdhhs.gov/draft-detailed-model-plan-liheap10-01-2026/download?attachment=",
-                "checkedAt": "2026-11-18"
+                "url": "https://www.ncdhhs.gov/news/press-releases/2026/11/30/low-income-energy-assistance-program-accept-applications-starting-dec-1",
+                "checkedAt": "2026-12-22"
               }
             ]
           },
@@ -2458,7 +2458,7 @@
             ],
             "start": null,
             "end": null,
-            "status": "expected",
+            "status": "confirmed",
             "note": {
               "en": "Help with energy bills (HEAP) and crisis help (ECIP) run all year through local agencies. Funds are limited and the most vulnerable homes go first.",
               "es": "La ayuda con las facturas de energía (HEAP) y la ayuda de crisis (ECIP) funcionan todo el año por agencias locales. Los fondos son limitados y los hogares más vulnerables van primero."
@@ -2466,11 +2466,11 @@
             "sources": [
               {
                 "url": "https://www.csd.ca.gov/Pages/LIHEAPProgram.aspx",
-                "checkedAt": "2026-11-18"
+                "checkedAt": "2026-12-22"
               },
               {
-                "url": "https://www.csd.ca.gov/Shared%20Documents/2027-Draft-LIHEAP-State-Plan.pdf",
-                "checkedAt": "2026-11-18"
+                "url": "https://www.csd.ca.gov/Shared%20Documents/2027-Final-LIHEAP-State-Plan.pdf",
+                "checkedAt": "2026-12-22"
               }
             ]
           }
@@ -2752,19 +2752,19 @@
             ],
             "start": "2026-10-01",
             "end": "2027-03-31",
-            "status": "expected",
+            "status": "confirmed",
             "note": {
               "en": "Heating season help. LIHEAP pays gas or propane bills only in winter, and only if that is your main heat. Call your local LIHEAP agency. Help depends on funds in your county.",
               "es": "Ayuda de la temporada de calefacción. LIHEAP paga facturas de gas o propano solo en invierno, y solo si es su calefacción principal. Llame a su agencia local de LIHEAP. La ayuda depende de los fondos de su condado."
             },
             "sources": [
               {
-                "url": "https://www.floridajobs.org/docs/lwdb-resources/lwdb-grants-management/economic-self-sufficiency-organizations/esso-grant-agreements/liheap/2026-liheap/draft-ffy2027_comm_liheap_model-plan-template_watermark.pdf?sfvrsn=b7729d30_1",
-                "checkedAt": "2026-10-21"
+                "url": "https://www.floridajobs.org/docs/default-document-library/ffy2027_comm_liheap_model-plan.pdf?sfvrsn=1d7fbe8f_1",
+                "checkedAt": "2026-12-22"
               },
               {
                 "url": "https://www.floridajobs.org/community-development/Low-Income-Home-Energy-Assistance-Program",
-                "checkedAt": "2026-10-21"
+                "checkedAt": "2026-12-22"
               }
             ]
           },
@@ -2776,19 +2776,19 @@
             ],
             "start": null,
             "end": null,
-            "status": "expected",
+            "status": "confirmed",
             "note": {
               "en": "Crisis help runs all year if your power is off or about to be shut off. Bring your final shutoff notice. Florida has no state rule that stops shutoffs in hot or cold weather. In a life-threatening emergency, call 9-1-1.",
               "es": "La ayuda de crisis funciona todo el año si le cortaron la luz o se la van a cortar. Lleve su aviso final de corte. Florida no tiene una regla estatal que impida cortes en clima caliente o frío. En una emergencia que pone en riesgo la vida, llame al 9-1-1."
             },
             "sources": [
               {
-                "url": "https://www.floridajobs.org/docs/lwdb-resources/lwdb-grants-management/economic-self-sufficiency-organizations/esso-grant-agreements/liheap/2026-liheap/draft-ffy2027_comm_liheap_model-plan-template_watermark.pdf?sfvrsn=b7729d30_1",
-                "checkedAt": "2026-10-21"
+                "url": "https://www.floridajobs.org/docs/default-document-library/ffy2027_comm_liheap_model-plan.pdf?sfvrsn=1d7fbe8f_1",
+                "checkedAt": "2026-12-22"
               },
               {
                 "url": "https://www.floridajobs.org/community-development/Low-Income-Home-Energy-Assistance-Program",
-                "checkedAt": "2026-10-21"
+                "checkedAt": "2026-12-22"
               },
               {
                 "url": "https://liheapch.acf.gov/Disconnect/SeasonalDisconnect.htm",
