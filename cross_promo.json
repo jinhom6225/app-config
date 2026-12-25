@@ -1186,6 +1186,23 @@
         "android": "https://play.google.com/store/apps/details?id=com.joe.magnifiercam"
       },
       "enabled": true
+    },
+    "jbasket_light": {
+      "title": {
+        "ko": "일본 농구 하이라이트",
+        "en": "Japan Basketball Highlights",
+        "ja": "日本バスケ ハイライト"
+      },
+      "description": {
+        "ko": "일본 남자 프로농구 결과·하이라이트·일정·순위",
+        "en": "Results, highlights, schedule & standings",
+        "ja": "試合結果・ハイライト・日程・順位表"
+      },
+      "icon_url": "https://raw.githubusercontent.com/jinhom6225/app-config/main/icons/jbasket_light.png",
+      "stores": {
+        "android": "https://play.google.com/store/apps/details?id=com.joe.jbasket"
+      },
+      "enabled": true
     }
   },
   "rules": {
@@ -1276,6 +1293,7 @@
     "strayanimalalert": [],
     "reversi": [],
     "lotto_picker": [],
-    "magnifier_cam": []
+    "magnifier_cam": [],
+    "jbasket_light": ["nba2_light"]
   }
 }
