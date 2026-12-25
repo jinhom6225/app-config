@@ -221,11 +221,13 @@
     "serie_light": {
       "title": {
         "ko": "이탈리아 축구 하이라이트",
-        "en": "Italian Football Highlights"
+        "en": "Italian Football Highlights",
+        "it": "Highlights Calcio Italiano"
       },
       "description": {
         "ko": "이탈리아 1·2부 리그 하이라이트",
-        "en": "Italian football highlights"
+        "en": "Italian football highlights",
+        "it": "Gli highlights del calcio italiano"
       },
       "icon_url": "https://raw.githubusercontent.com/jinhom6225/app-config/main/icons/v2/serie_light.png",
       "stores": {
@@ -283,11 +285,13 @@
     "nba2_light": {
       "title": {
         "ko": "미국 프로 농구 하이라이트",
-        "en": "Pro Basketball Highlights"
+        "en": "Pro Basketball Highlights",
+        "ja": "プロバスケ ハイライト"
       },
       "description": {
         "ko": "미국 프로 농구 하이라이트",
-        "en": "Pro basketball highlights"
+        "en": "Pro basketball highlights",
+        "ja": "アメリカのプロバスケ ハイライト動画"
       },
       "icon_url": "https://raw.githubusercontent.com/jinhom6225/app-config/main/icons/v2/nba2_light.png",
       "stores": {
@@ -454,11 +458,13 @@
     "svleague_light": {
       "title": {
         "ko": "일본 프로배구 하이라이트",
-        "en": "Japanese Volleyball Highlights"
+        "en": "Japanese Volleyball Highlights",
+        "it": "Highlights Volley Giapponese"
       },
       "description": {
         "ko": "일본 프로배구 하이라이트",
-        "en": "Japanese pro volleyball"
+        "en": "Japanese pro volleyball",
+        "it": "Gli highlights del volley giapponese"
       },
       "icon_url": "https://raw.githubusercontent.com/jinhom6225/app-config/main/icons/v2/svleague_light.png",
       "stores": {
