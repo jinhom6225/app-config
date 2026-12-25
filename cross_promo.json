@@ -1203,6 +1203,23 @@
         "android": "https://play.google.com/store/apps/details?id=com.joe.jbasket"
       },
       "enabled": true
+    },
+    "itavolley_light": {
+      "title": {
+        "ko": "이탈리아 배구 하이라이트",
+        "en": "Pallavolo Italia: Volleyball",
+        "it": "Pallavolo Italia: Highlights"
+      },
+      "description": {
+        "ko": "이탈리아 남녀 배구 결과·하이라이트·일정·순위",
+        "en": "Italian volleyball results & highlights",
+        "it": "Risultati, highlights, calendario e classifica"
+      },
+      "icon_url": "https://raw.githubusercontent.com/jinhom6225/app-config/main/icons/itavolley_light.png",
+      "stores": {
+        "android": "https://play.google.com/store/apps/details?id=com.joe.pallavolo"
+      },
+      "enabled": true
     }
   },
   "rules": {
@@ -1294,6 +1311,7 @@
     "reversi": [],
     "lotto_picker": [],
     "magnifier_cam": [],
-    "jbasket_light": ["nba2_light"]
+    "jbasket_light": ["nba2_light"],
+    "itavolley_light": ["serie_light", "svleague_light"]
   }
 }
