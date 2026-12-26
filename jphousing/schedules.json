@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 2,
-  "updatedAt": "2026-12-01",
+  "version": 3,
+  "updatedAt": "2026-12-26",
   "operators": [
     {
       "id": "tokyo_toei",
@@ -52,15 +52,11 @@
             "single"
           ],
           "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/index_zuiji_tannsinn.html",
-          "note": "2026年10月24日時点で募集中の住宅はありません。過去に募集した住宅でキャンセルが出たときに再募集があり、毎月下旬ごろに公式ページで告知されます。申込みは電話の専用ダイヤルのみ。",
+          "note": "次の受付は2027年1月19日（火）の午前9時から9時30分まで、この日限りです。対象は八王子市の南大沢団地1戸と東大和市の狭山四丁目アパート2戸の計3戸で、なくなり次第終了。申込みは電話の専用ダイヤルのみで、番号と入居資格（60歳以上など）は公式ページで確認してください。",
           "sources": [
             {
               "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/index_zuiji_tannsinn.html",
-              "checkedAt": "2026-10-24"
-            },
-            {
-              "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/index.html",
-              "checkedAt": "2026-10-24"
+              "checkedAt": "2026-12-26"
             }
           ]
         },
@@ -716,27 +712,28 @@
       "targets": [
         "marriage"
       ],
-      "units": null,
+      "units": 25,
       "dates": {
-        "applyStart": "2026-12-15",
+        "applyStart": "2026-12-14",
         "applyEnd": "2026-12-25",
-        "deadlineType": "online_2359"
+        "deadlineType": "online_2359",
+        "lottery": "2027-01-28"
       },
-      "status": "expected",
+      "status": "confirmed",
       "applyMethods": [
         "online",
         "mail"
       ],
-      "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/index_maituki.html",
-      "note": "未発表。受付開始日と締切日は前年12月（15日〜26日、年末前に締切）の例からの見込み。結婚予定者向のみの見込み。抽せん日は未定。",
+      "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/maituki_r8_12.html",
+      "note": "結婚予定者向（定期使用住宅）の抽せん方式で、募集は25戸。受付はオンラインが12月25日23時59分まで、郵送は同日必着（申込書のダウンロードは12月21日18時まで）。結婚後半年以内の人も申込み可。抽せんは1月28日で、結果は同日18時以降に公開。落せん・補欠になった人向けに先着順の二次募集が行われます。",
       "sources": [
         {
-          "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/index_maituki.html",
-          "checkedAt": "2026-12-01"
+          "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/maituki_r8_12.html",
+          "checkedAt": "2026-12-26"
         },
         {
-          "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/maituki_r7_12.html",
-          "checkedAt": "2026-10-24"
+          "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/index_maituki.html",
+          "checkedAt": "2026-12-26"
         }
       ]
     },
@@ -865,25 +862,17 @@
         "applyEnd": "2027-02-16",
         "deadlineType": "online_2359"
       },
-      "status": "expected",
+      "status": "confirmed",
       "applyMethods": [
         "online",
         "mail"
       ],
       "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/index_teiki.html",
-      "note": "未発表。2月上旬に家族向（ポイント方式）と単身者向・シルバーピア（抽せん方式）を募集する決まり。受付開始日と締切日は、前年・前々年が2月第1月曜から翌々週火曜までだった例からの見込み。前年はポイント方式の郵送分が締切日18時必着でした。抽せん日は未定（前年は3月19日）。",
+      "note": "家族向（ポイント方式）と単身者向・シルバーピア（抽せん方式）の募集。受付はオンラインが2月16日23時59分まで、郵送は同日必着（申込書の配布は2月9日まで）。資格等の概要は1月22日18時以降、募集住戸の詳細は2月1日以降に公式ページで公開。抽せん日は未発表です。",
       "sources": [
         {
           "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/index_teiki.html",
-          "checkedAt": "2026-12-01"
-        },
-        {
-          "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/teiki_2026_2.html",
-          "checkedAt": "2026-10-24"
-        },
-        {
-          "url": "https://www.to-kousya.or.jp/kouei/toeibosyu/teiki_2025_2.html",
-          "checkedAt": "2026-10-24"
+          "checkedAt": "2026-12-26"
         }
       ]
     },
