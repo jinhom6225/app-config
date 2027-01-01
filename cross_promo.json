@@ -1254,6 +1254,23 @@
         "android": "https://play.google.com/store/apps/details?id=com.mjhlabs.tojeong"
       },
       "enabled": true
+    },
+    "affordableapts": {
+      "title": {
+        "en": "Low Income Apartments Finder",
+        "es": "Apartamentos de Bajos Ingresos",
+        "ko": "미국 저소득 아파트 찾기"
+      },
+      "description": {
+        "en": "Find income-based apartments near you",
+        "es": "Busque apartamentos según sus ingresos",
+        "ko": "내 주변 소득 기준 아파트 찾기"
+      },
+      "icon_url": "https://raw.githubusercontent.com/jinhom6225/app-config/main/icons/affordableapts.png",
+      "stores": {
+        "android": "https://play.google.com/store/apps/details?id=com.joe.affordableapts"
+      },
+      "enabled": true
     }
   },
   "rules": {
@@ -1348,6 +1365,7 @@
     "jbasket_light": ["nba2_light"],
     "itavolley_light": ["serie_light", "svleague_light"],
     "dongnejob": ["tojeong"],
-    "tojeong": []
+    "tojeong": [],
+    "affordableapts": []
   }
 }
