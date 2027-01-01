@@ -1226,6 +1226,21 @@
         "android": "https://play.google.com/store/apps/details?id=com.joe.pallavolo"
       },
       "enabled": true
+    },
+    "dongnejob": {
+      "title": {
+        "ko": "동네 일자리 알림",
+        "en": "Senior Job Alerts Korea"
+      },
+      "description": {
+        "ko": "우리 동네 새 시니어 일자리 공고를 알림으로",
+        "en": "New local job posts for seniors in Korea"
+      },
+      "icon_url": "https://raw.githubusercontent.com/jinhom6225/app-config/main/icons/dongnejob.png",
+      "stores": {
+        "android": "https://play.google.com/store/apps/details?id=com.joe.dongnejob"
+      },
+      "enabled": true
     }
   },
   "rules": {
@@ -1318,6 +1333,7 @@
     "lotto_picker": [],
     "magnifier_cam": [],
     "jbasket_light": ["nba2_light"],
-    "itavolley_light": ["serie_light", "svleague_light"]
+    "itavolley_light": ["serie_light", "svleague_light"],
+    "dongnejob": []
   }
 }
